@@ -1,0 +1,1 @@
+El proyecto que se desarrolla en este repositorio va destinado a la aprobación de la cátedra Trabajo Final de la carrera de Analista en Sistemas en Computación de la [Facultad de Ciencias Exactas Química y Naturales](https://www.fceqyn.unam.edu.ar/).
